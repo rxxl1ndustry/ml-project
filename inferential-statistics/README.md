@@ -11,11 +11,10 @@
 
 ## 데이터 출처와 재현 범위
 
-과제 안내문에 수업용 폴더 주소가 없어 공개본을 사용했다. 수업용 CSV 및 컬럼 정의서와 대조하지 못했다. 특히 Part 2는 원본 행 순서에 민감하다. 데이터 파일은 저장소에 포함하지 않았다.
+팀스파르타 추론통계 과제 데이터 폴더의 원본 CSV 두 개와 각 컬럼정의서.xlsx를 사용했다. 원자료는 재배포하지 않는다. 수업에서 받은 아래 파일을 노트북과 같은 위치의 data 폴더에 둔다.
 
-1. [Kaggle House Prices](https://www.kaggle.com/datasets/lespin/house-prices-dataset)의 train.csv에서 첫 열 Id만 제거한다. 순서를 유지해 data/ames_housing.csv로 저장한다(1,460행).
-2. [Kaggle Cookie Cats](https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats)의 cookie_cats.csv를 data/cookie_cats.csv로 저장한다(90,189행).
-3. 수업본으로 교체할 경우 모든 셀을 재실행하고 결과와 해석을 대조한다.
+- data/ames_housing.csv · 판매 1,460건, 10열. 표본 추출 전 행 순서를 유지한다.
+- data/cookie_cats.csv · 사용자 90,189명, 5열. 복귀 여부는 불리언으로 읽는다.
 
 ## 실행 방법
 
